@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{72E001AE-403A-4955-9703-A88E9A249D8D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{28F79362-211B-48F7-A56E-9FB7218903F4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EShop.Domain", "Core\EShop.Domain\EShop.Domain.csproj", "{185A38D2-27DD-41F5-B637-D278870C6E02}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EShop.Application", "Core\EShop.Application\EShop.Application.csproj", "{229ED218-9B01-48AC-9E8D-38669AADA350}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EShop.Infrastructure", "Infrastructure\EShop.Infrastructure\EShop.Infrastructure.csproj", "{8E50F0A8-4B4A-4183-B37A-2D85DE6FEF64}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EShop.DataAccessLayer", "Infrastructure\EShop.DataAccessLayer\EShop.DataAccessLayer.csproj", "{516A7BC6-2E13-4746-8DBF-5B46546F5E0E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EShopWebApi", "EShopWebApi\EShopWebApi.csproj", "{200FCE25-01BB-4325-9D72-0746E42AE734}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{185A38D2-27DD-41F5-B637-D278870C6E02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{185A38D2-27DD-41F5-B637-D278870C6E02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{185A38D2-27DD-41F5-B637-D278870C6E02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{185A38D2-27DD-41F5-B637-D278870C6E02}.Release|Any CPU.Build.0 = Release|Any CPU
+		{229ED218-9B01-48AC-9E8D-38669AADA350}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{229ED218-9B01-48AC-9E8D-38669AADA350}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{229ED218-9B01-48AC-9E8D-38669AADA350}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{229ED218-9B01-48AC-9E8D-38669AADA350}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8E50F0A8-4B4A-4183-B37A-2D85DE6FEF64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E50F0A8-4B4A-4183-B37A-2D85DE6FEF64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E50F0A8-4B4A-4183-B37A-2D85DE6FEF64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E50F0A8-4B4A-4183-B37A-2D85DE6FEF64}.Release|Any CPU.Build.0 = Release|Any CPU
+		{516A7BC6-2E13-4746-8DBF-5B46546F5E0E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{516A7BC6-2E13-4746-8DBF-5B46546F5E0E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{516A7BC6-2E13-4746-8DBF-5B46546F5E0E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{516A7BC6-2E13-4746-8DBF-5B46546F5E0E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{200FCE25-01BB-4325-9D72-0746E42AE734}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{200FCE25-01BB-4325-9D72-0746E42AE734}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{200FCE25-01BB-4325-9D72-0746E42AE734}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{200FCE25-01BB-4325-9D72-0746E42AE734}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{185A38D2-27DD-41F5-B637-D278870C6E02} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{229ED218-9B01-48AC-9E8D-38669AADA350} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{8E50F0A8-4B4A-4183-B37A-2D85DE6FEF64} = {72E001AE-403A-4955-9703-A88E9A249D8D}
+		{516A7BC6-2E13-4746-8DBF-5B46546F5E0E} = {72E001AE-403A-4955-9703-A88E9A249D8D}
+		{200FCE25-01BB-4325-9D72-0746E42AE734} = {28F79362-211B-48F7-A56E-9FB7218903F4}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {281837A9-70D2-436A-B370-01CF0A37B773}
+	EndGlobalSection
+EndGlobal
